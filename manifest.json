@@ -32,5 +32,10 @@
                 "default": "Alt+Shift+R"
             }
         }
+    },
+    "browser_specific_settings": {
+        "gecko": {
+            "id": "get-rss-feed-url@shevabam.github.io"
+        }
     }
 }
